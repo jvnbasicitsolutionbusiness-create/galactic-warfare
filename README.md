@@ -25,6 +25,8 @@ Install Node.js 20.19 or newer first; npm is included with Node.js.
   npm start      Start production server
   npm run dev    Start with nodemon (auto-restart)
 
+  --------------------------------------------------------
+
 ## Local Development <- (UNNESECARRY AT THIS POINT)
 
   npm run dev
@@ -33,6 +35,8 @@ Install Node.js 20.19 or newer first; npm is included with Node.js.
   Main menu:  http://localhost:3000/
   Game:       http://localhost:3000/game.html
   Health API: http://localhost:3000/api/health
+
+  ---------------------------------------------------------
 
 ## Project Structure
 
