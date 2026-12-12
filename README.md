@@ -25,7 +25,7 @@ Install Node.js 20.19 or newer first; npm is included with Node.js.
   npm start      Start production server
   npm run dev    Start with nodemon (auto-restart)
 
-## Local Development
+## Local Development <- (UNNESECARRY AT THIS POINT)
 
   npm run dev
   Open http://localhost:3000
